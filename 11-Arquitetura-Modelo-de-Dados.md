@@ -511,15 +511,15 @@ Algumas tabelas já previstas para fases posteriores:
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Stack Tecnológica](./stack-tecnologica.md)
-- 📄 [Estrutura do Projeto](./estrutura-projeto.md)
-- 📄 [Contratos da API](./api-contratos.md) *(próximo documento)*
+- 📄 [[09-Arquitetura-Stack-Tecnologica]]
+- 📄 [[10-Arquitetura-Estrutura-do-Projeto]]
+- 📄 [[12-Arquitetura-Contratos-da-API]] *(próximo documento)*
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

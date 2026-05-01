@@ -792,17 +792,17 @@ Cada US vai gerar:
 
 ## 🔗 Documentos Relacionados
 
-- 📦 [Épicos da Fase 1](../04-epicos/epicos.md)
-- 📄 [Regras de Usuário](../02-regras-negocio/regras-usuario.md)
-- 📄 [Regras Gerais](../02-regras-negocio/regras-gerais.md)
-- 📄 [Contratos da API](../03-arquitetura/api-contratos.md)
-- 📄 [Personas](../01-visao/personas.md)
+- 📦 [[13-Epicos]]
+- 📄 [[05-Regras-de-Negocio-Usuarios]]
+- 📄 [[04-Regras-de-Negocio-Gerais]]
+- 📄 [[12-Arquitetura-Contratos-da-API]]
+- 📄 [[03-Personas]]
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 ---

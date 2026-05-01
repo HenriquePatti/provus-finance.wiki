@@ -227,7 +227,7 @@ DB_PATH=./database/provus.db
 
 ## 🧪 Testes
 
-A estratégia adotada é **100% Testes de API** — mais detalhes em [`06-testes/estrategia-testes.md`](../06-testes/estrategia-testes.md).
+A estratégia adotada é **100% Testes de API** — mais detalhes em [[19-Estrategia-de-Testes]].
 
 ### Mocha
 
@@ -461,7 +461,7 @@ A decisão final considerará:
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

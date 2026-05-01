@@ -365,17 +365,17 @@ Total de **54 regras** de conta, organizadas em 12 grupos:
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Regras Gerais](./regras-gerais.md)
-- 📄 [Regras de Usuário](./regras-usuario.md)
-- 📄 [Regras de Transação](./regras-transacao.md) *(em breve)*
-- 📄 [Contratos da API](../03-arquitetura/api-contratos.md)
-- 📄 [Modelo de Dados](../03-arquitetura/modelo-dados.md)
+- 📄 [[04-Regras-de-Negocio-Gerais]]
+- 📄 [[05-Regras-de-Negocio-Usuarios]]
+- 📄 [[08-Regras-de-Negocio-Transacoes]] *(em breve)*
+- 📄 [[12-Arquitetura-Contratos-da-API]]
+- 📄 [[11-Arquitetura-Modelo-de-Dados]]
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

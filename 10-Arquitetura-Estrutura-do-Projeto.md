@@ -478,15 +478,15 @@ Cada camada pode ser testada separadamente, mas como adotamos **Testes de API**,
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Stack Tecnológica](./stack-tecnologica.md)
-- 📄 [Modelo de Dados](./modelo-dados.md) *(próximo documento)*
-- 📄 [Contratos da API](./api-contratos.md) *(em breve)*
+- 📄 [[09-Arquitetura-Stack-Tecnologica]]
+- 📄 [[11-Arquitetura-Modelo-de-Dados]] *(próximo documento)*
+- 📄 [[12-Arquitetura-Contratos-da-API]] *(em breve)*
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

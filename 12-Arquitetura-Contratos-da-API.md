@@ -537,9 +537,9 @@ Os comentários JSDoc no código geram automaticamente a especificação OpenAPI
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Stack Tecnológica](./stack-tecnologica.md)
-- 📄 [Estrutura do Projeto](./estrutura-projeto.md)
-- 📄 [Modelo de Dados](./modelo-dados.md)
+- 📄 [[09-Arquitetura-Stack-Tecnologica]]
+- 📄 [[10-Arquitetura-Estrutura-do-Projeto]]
+- 📄 [[11-Arquitetura-Modelo-de-Dados]]
 - 📄 Regras de Negócio *(em breve)*
 - 📄 User Stories *(em breve)*
 
@@ -547,7 +547,7 @@ Os comentários JSDoc no código geram automaticamente a especificação OpenAPI
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

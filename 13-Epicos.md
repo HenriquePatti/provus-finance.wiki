@@ -158,7 +158,7 @@ Este épico cobre:
 | US-004 | Alterar senha |
 | US-005 | Excluir própria conta |
 
-> 📄 Detalhamento completo em [`fase-1-fundacao.md`](../05-user-stories/fase-1-fundacao.md).
+> 📄 Detalhamento completo em [[14-US-EP001-Usuarios]].
 
 ### 🔗 Regras de Negócio Cobertas
 
@@ -500,16 +500,16 @@ EP-005 (Transações)   ███████████     6 US
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Visão do Produto](../01-visao/visao-produto.md)
-- 📄 [Personas](../01-visao/personas.md)
-- 📄 [Regras de Negócio](../02-regras-negocio/)
-- 📄 [User Stories — Fase 1](../05-user-stories/fase-1-fundacao.md) *(próximo documento)*
+- 📄 [[02-Visao-do-Produto]]
+- 📄 [[03-Personas]]
+- 📄 [[04-Regras-de-Negocio-Gerais]]
+- 📄 [[14-US-EP001-Usuarios]] *(próximo documento)*
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

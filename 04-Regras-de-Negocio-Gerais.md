@@ -284,13 +284,13 @@ Contas com `ativa = 0` não aparecem em listagens por padrão. Para incluí-las,
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Visão do Produto](../01-visao/visao-produto.md)
-- 📄 [Contratos da API](../03-arquitetura/api-contratos.md)
-- 📄 [Modelo de Dados](../03-arquitetura/modelo-dados.md)
-- 📄 [Regras de Usuário](./regras-usuario.md) *(próximo documento)*
-- 📄 [Regras de Conta](./regras-conta.md) *(em breve)*
-- 📄 [Regras de Categoria](./regras-categoria.md) *(em breve)*
-- 📄 [Regras de Transação](./regras-transacao.md) *(em breve)*
+- 📄 [[02-Visao-do-Produto]]
+- 📄 [[12-Arquitetura-Contratos-da-API]]
+- 📄 [[11-Arquitetura-Modelo-de-Dados]]
+- 📄 [[05-Regras-de-Negocio-Usuarios]] *(próximo documento)*
+- 📄 [[06-Regras-de-Negocio-Contas]] *(em breve)*
+- 📄 [[07-Regras-de-Negocio-Categorias]] *(em breve)*
+- 📄 [[08-Regras-de-Negocio-Transacoes]] *(em breve)*
 
 ---
 
@@ -319,7 +319,7 @@ Cada regra é **testável** e gerará pelo menos um caso de teste na matriz de r
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

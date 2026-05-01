@@ -305,15 +305,15 @@ Profissionais que precisam de recursos fiscais, emissão de notas, categorizaç�
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Visão do Produto](./visao-produto.md)
-- 📄 [Regras de Negócio](../02-regras-negocio/)
-- 📄 [User Stories](../05-user-stories/)
+- 📄 [[02-Visao-do-Produto]]
+- 📄 [[04-Regras-de-Negocio-Gerais]]
+- 📄 [[14-US-EP001-Usuarios]]
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

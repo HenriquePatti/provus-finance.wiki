@@ -97,7 +97,7 @@ Pessoas que desejam **organizar suas finanças pessoais** de forma autônoma, in
 - **Desiludidos com apps atuais** — acharam os disponíveis muito complexos ou intrusivos
 - **Casais e famílias** — querem registrar finanças em conjunto *(fase futura)*
 
-> 📄 As personas detalhadas estão em [`personas.md`](./personas.md).
+> 📄 As personas detalhadas estão em [[03-Personas]].
 
 ---
 
@@ -244,16 +244,16 @@ Cada funcionalidade é projetada para ser testável. Um requisito que não pode 
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Personas](./personas.md) — detalhamento dos perfis de usuário
-- 📄 [Regras de Negócio](../02-regras-negocio/) — regras funcionais e não funcionais
-- 📄 [Arquitetura](../03-arquitetura/) — stack, estrutura e modelo de dados
-- 📄 [Épicos](../04-epicos/) — agrupamento de funcionalidades
+- 📄 [[03-Personas]] — detalhamento dos perfis de usuário
+- 📄 [[04-Regras-de-Negocio-Gerais]] — regras funcionais e não funcionais
+- 📄 [[09-Arquitetura-Stack-Tecnologica]] — stack, estrutura e modelo de dados
+- 📄 [[13-Epicos]] — agrupamento de funcionalidades
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

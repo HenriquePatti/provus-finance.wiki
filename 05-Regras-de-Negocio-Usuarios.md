@@ -346,17 +346,17 @@ Total de **49 regras** de usuário, organizadas em 10 grupos:
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Regras Gerais](./regras-gerais.md)
-- 📄 [Regras de Conta](./regras-conta.md) *(próximo documento)*
-- 📄 [Contratos da API](../03-arquitetura/api-contratos.md)
-- 📄 [Modelo de Dados](../03-arquitetura/modelo-dados.md)
-- 📄 [Personas](../01-visao/personas.md)
+- 📄 [[04-Regras-de-Negocio-Gerais]]
+- 📄 [[06-Regras-de-Negocio-Contas]] *(próximo documento)*
+- 📄 [[12-Arquitetura-Contratos-da-API]]
+- 📄 [[11-Arquitetura-Modelo-de-Dados]]
+- 📄 [[03-Personas]]
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

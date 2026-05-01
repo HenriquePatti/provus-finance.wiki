@@ -511,18 +511,18 @@ Total de **75 regras** de transação, organizadas em 16 grupos:
 
 ## 🔗 Documentos Relacionados
 
-- 📄 [Regras Gerais](./regras-gerais.md)
-- 📄 [Regras de Usuário](./regras-usuario.md)
-- 📄 [Regras de Conta](./regras-conta.md)
-- 📄 [Regras de Categoria](./regras-categoria.md)
-- 📄 [Modelo de Dados](../03-arquitetura/modelo-dados.md)
-- 📄 [Contratos da API](../03-arquitetura/api-contratos.md)
+- 📄 [[04-Regras-de-Negocio-Gerais]]
+- 📄 [[05-Regras-de-Negocio-Usuarios]]
+- 📄 [[06-Regras-de-Negocio-Contas]]
+- 📄 [[07-Regras-de-Negocio-Categorias]]
+- 📄 [[11-Arquitetura-Modelo-de-Dados]]
+- 📄 [[12-Arquitetura-Contratos-da-API]]
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 

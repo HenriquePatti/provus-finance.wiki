@@ -751,18 +751,18 @@ US-014 (Saldo):        ██████    5 CAs
 
 ## 🔗 Documentos Relacionados
 
-- 📦 [Épicos da Fase 1](../04-epicos/epicos.md)
-- 📄 [Regras de Negócio](../02-regras-negocio/)
-- 📄 [Contratos da API](../03-arquitetura/api-contratos.md)
-- 📄 [Personas](../01-visao/personas.md)
-- 📄 [User Stories — EP-001](ep-001-usuarios.md)
-- 📄 [User Stories — EP-002](ep-002-autenticacao.md)
+- 📦 [[13-Epicos]]
+- 📄 [[04-Regras-de-Negocio-Gerais]]
+- 📄 [[12-Arquitetura-Contratos-da-API]]
+- 📄 [[03-Personas]]
+- 📄 [[14-US-EP001-Usuarios]]
+- 📄 [[15-US-EP002-Autenticacao]]
 
 ---
 
 <div align="center">
 
-**← Voltar ao [README principal](../../README.md)**
+**← Voltar ao [[Home]]**
 
 </div>
 
